@@ -1,6 +1,6 @@
 # Hybrid Neuro-Symbolic Tracking for Smart City Aerial-View Occlusion Resilient Vehicle Tracking
 
-> **Aerial MOT** – A robust multi‑object tracking system designed for UAV‑based vehicle tracking in smart city environments, with hybrid neuro‑symbolic reasoning to handle occlusions.
+> **Aerial MOT**: A robust multi‑object tracking system designed for UAV‑based vehicle tracking in smart city environments, with hybrid neuro‑symbolic reasoning to handle occlusions.
 
 ## 📥 Dataset
 
